@@ -22,8 +22,10 @@
             --text-secondary: #9999bb;
             --accent-blue: #4e8cff;
             --accent-teal: #00d4aa;
+            --accent-mango: #ffb347;
             --border-color: rgba(255, 255, 255, 0.06);
             --glow-teal: rgba(0, 212, 170, 0.16);
+            --glow-mango: rgba(255, 179, 71, 0.18);
         }
         body {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -237,7 +239,7 @@
             color: var(--text-secondary);
             line-height: 1.65;
         }
-        /* Bottom CTA & Play Store Button */
+        /* Bottom CTA & Store Badges */
         .cta-section {
             text-align: center;
             padding: 64px 0 72px;
@@ -252,19 +254,29 @@
             font-size: 15px;
             margin-bottom: 28px;
         }
-        .play-btn {
+        .cta-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+        }
+        .play-btn,
+        .mango-btn {
             display: inline-flex;
             align-items: center;
             gap: 12px;
-            padding: 14px 36px;
+            padding: 14px 30px;
             background: linear-gradient(135deg, #1a1a3a 0%, #252550 100%);
-            border: 1px solid rgba(0, 212, 170, 0.28);
             border-radius: 14px;
             text-decoration: none;
             color: var(--text-primary);
             font-size: 14px;
             font-weight: 500;
             transition: all 0.3s ease;
+        }
+        .play-btn {
+            border: 1px solid rgba(0, 212, 170, 0.28);
             box-shadow: 0 12px 32px -10px var(--glow-teal);
         }
         .play-btn:hover {
@@ -272,10 +284,23 @@
             border-color: rgba(0, 212, 170, 0.55);
             transform: translateY(-2px);
         }
-        .play-btn svg {
+        .mango-btn {
+            border: 1px solid rgba(255, 179, 71, 0.32);
+            box-shadow: 0 12px 32px -10px var(--glow-mango);
+        }
+        .mango-btn:hover {
+            background: linear-gradient(135deg, #252550 0%, #32284a 100%);
+            border-color: rgba(255, 179, 71, 0.65);
+            transform: translateY(-2px);
+        }
+        .play-btn svg,
+        .mango-btn svg {
             width: 24px;
             height: 24px;
             flex-shrink: 0;
+        }
+        .mango-btn svg {
+            color: var(--accent-mango);
         }
         .play-btn-text {
             display: flex;
@@ -415,13 +440,22 @@
         <section class="cta-section">
             <h2>Experience the Fastest Way to Calculate</h2>
             <p>Add Real Widget Calculator to your Android home screen today.</p>
-            <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.realcalculator.app" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 2.302a1 1 0 0 1 0 1.38l-2.302 2.302L15.196 12l2.502-2.492zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
-                <span class="play-btn-text">
-                    <span class="play-btn-label">Get it on</span>
-                    <span class="play-btn-store">Google Play</span>
-                </span>
-            </a>
+            <div class="cta-actions">
+                <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.realcalculator.app" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 2.302a1 1 0 0 1 0 1.38l-2.302 2.302L15.196 12l2.502-2.492zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
+                    <span class="play-btn-text">
+                        <span class="play-btn-label">Get it on</span>
+                        <span class="play-btn-store">Google Play</span>
+                    </span>
+                </a>
+                <a class="mango-btn" href="https://www.mangomarket.ai.kr/service/real-widget-calc?ref=real-widget-calc" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C9.5 2 7.5 3.6 6.8 5.8 4.2 6.5 2.5 9.1 2.8 12c.4 3.9 3.6 7.4 7.7 9.1 1.1.5 2.4.7 3.7.4 3.4-.7 6.2-3.9 6.8-7.7.6-3.7-1.1-7.4-4.2-9.2C15.5 3 13.8 2 12 2zm3.2 4.5c1.8 1.2 2.8 3.3 2.5 5.6-.4 2.5-2.3 4.8-4.6 5.3-.9.2-1.8.1-2.6-.2-2.8-1.2-4.8-3.6-5.1-6.1-.2-1.7.7-3.3 2.2-3.9.6-.2 1.1-.7 1.3-1.3.4-1.2 1.5-2 2.8-2 1.2 0 2.4.9 3.5 2.6z"/></svg>
+                    <span class="play-btn-text">
+                        <span class="play-btn-label">Featured on</span>
+                        <span class="play-btn-store">Black Mango</span>
+                    </span>
+                </a>
+            </div>
         </section>
 
         <footer>
