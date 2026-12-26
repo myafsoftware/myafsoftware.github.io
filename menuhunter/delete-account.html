@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Menu Hunter – Privacy Policy</title>
+  <title>Menu Hunter – Account &amp; Data Deletion</title>
   <style>
     :root {
       --bg: #f8f9fa;
@@ -24,7 +24,7 @@
       line-height: 1.6;
     }
     .container {
-      max-width: 760px;
+      max-width: 720px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
@@ -42,12 +42,28 @@
       border-radius: 999px;
       margin-bottom: 12px;
     }
-    h1 { margin: 0 0 6px; font-size: 26px; color: var(--navy); }
-    h2 { margin: 24px 0 8px; font-size: 18px; color: var(--navy); }
-    h3 { margin: 16px 0 6px; font-size: 15px; color: var(--text); }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      color: var(--navy);
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 18px;
+      color: var(--navy);
+    }
     p, li { color: var(--muted); font-size: 15px; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 6px; }
+    ol, ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .email-box {
+      background: #f1f5f9;
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+      color: var(--text);
+      font-size: 15px;
+    }
     a { color: var(--primary); text-decoration: none; font-weight: 600; }
     a:hover { text-decoration: underline; }
     footer {
@@ -62,73 +78,49 @@
 <body>
   <main class="container">
     <span class="badge">Menu Hunter (com.menuhunter.app)</span>
-    <h1>Privacy Policy</h1>
-    <p><strong>Effective Date:</strong> [EFFECTIVE_DATE] &bull; <strong>Contact:</strong> <a href="mailto:[YOUR_CONTACT_EMAIL]">[YOUR_CONTACT_EMAIL]</a></p>
-
+    <h1>Account &amp; Data Deletion</h1>
     <p>
-      Menu Hunter ("we", "our", or "us") respects your privacy and is committed to protecting your personal data.
-      This Privacy Policy explains how we collect, use, store, and share information when you use the Menu Hunter mobile application (the "App").
+      This page explains how you can request the permanent deletion of your
+      <strong>Menu Hunter</strong> account and all associated personal data.
     </p>
 
-    <h2>1. Information We Collect</h2>
-    <h3>a. Account Information</h3>
-    <p>If you choose to create an account or sign in using Email/Password or Google Sign-In, we collect your email address, display name, profile photo URL (if provided by Google Sign-In), and unique Firebase user identifier (UID).</p>
+    <h2>How to Request Account Deletion</h2>
+    <ol>
+      <li>
+        Send an email from the email address registered to your Menu Hunter account to:
+        <div class="email-box">
+          <strong>Email:</strong> <a href="mailto:[YOUR_CONTACT_EMAIL]?subject=Account%20Deletion%20Request">[YOUR_CONTACT_EMAIL]</a><br />
+          <strong>Subject:</strong> Account Deletion Request
+        </div>
+      </li>
+      <li>
+        Include your registered email address (and optional display name) so we can verify account ownership.
+      </li>
+    </ol>
 
-    <h3>b. Location Data</h3>
-    <p>With your permission (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>), we use your approximate and precise location to display nearby restaurants, match scanned menus or QR codes to the correct venue, and submit new restaurant locations. We do not track your location in the background when the App is closed.</p>
-
-    <h3>c. Camera, Photos, and User-Generated Content</h3>
-    <p>With your permission (<code>CAMERA</code>), you can capture menu photos or scan QR codes. When you upload content or interact with venues, we collect submitted menu photos, QR menu URLs, restaurant submissions, ratings, written reviews, and favorites. Uploaded menu photos may undergo automated (AI-assisted) and manual moderation before appearing publicly.</p>
-
-    <h3>d. Diagnostics, Analytics, and App Integrity</h3>
-    <p>We automatically collect limited technical data such as crash reports, performance logs, basic in-app usage events, device model, OS version, and integrity attestation tokens to keep the App reliable and secure.</p>
-
-    <h3>e. Advertising Data</h3>
-    <p>The App displays advertisements through <strong>Google AdMob</strong>. Google and its advertising partners may collect device identifiers (such as the Android Advertising ID), IP address, and ad interaction data to serve and measure ads.</p>
-
-    <h2>2. How We Use Your Information</h2>
+    <h2>What Data Will Be Deleted</h2>
     <ul>
-      <li>Provide and operate menu discovery, search, and interactive map features</li>
-      <li>Sync your saved menus, favorites, and reviews across devices</li>
-      <li>Moderate and publish community-submitted menu photos and venue updates</li>
-      <li>Detect, prevent, and address spam, abuse, and technical issues</li>
-      <li>Display banner advertisements to support the free operation of the App</li>
-    </ul>
-    <p>We do <strong>not</strong> sell your personal information to third parties.</p>
-
-    <h2>3. Third-Party Services</h2>
-    <ul>
-      <li><strong>Google Firebase</strong> (Authentication, Analytics, Crashlytics, App Check / Play Integrity) &mdash; <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy Policy</a></li>
-      <li><strong>Google AdMob</strong> (Advertising) &mdash; <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Advertising Policy</a></li>
-      <li><strong>Cloudflare R2</strong> (Image storage &amp; delivery) &mdash; <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Privacy Policy</a></li>
-      <li><strong>OpenFreeMap / MapLibre</strong> (Map tiles) &mdash; <a href="https://openfreemap.org/" target="_blank" rel="noopener">openfreemap.org</a></li>
+      <li>Your authentication account (email address, display name, profile photo URL, and Firebase UID)</li>
+      <li>Your saved favorite restaurants list</li>
+      <li>Your user ratings, reviews, and personal account records</li>
     </ul>
 
-    <h2>4. Data Storage and Security</h2>
-    <p>Your data is stored locally on your device for offline caching and on our secured backend servers (PostgreSQL and Cloudflare R2). While we apply reasonable technical safeguards to protect your data, no method of electronic transmission or storage is 100% secure.</p>
-
-    <h2>5. Data Retention and Account Deletion</h2>
+    <h2>Data Retention &amp; Processing Time</h2>
     <p>
-      We retain your account data for as long as your account remains active or as needed to provide the service.
-      You can request permanent deletion of your account and associated data at any time by following the instructions on our
-      <a href="https://myafsoftware.github.io/menuhunter/delete-account.html">Account &amp; Data Deletion page</a>
-      or emailing <a href="mailto:[YOUR_CONTACT_EMAIL]">[YOUR_CONTACT_EMAIL]</a>. Verified requests are processed within 30 days.
+      Verified deletion requests are processed within <strong>30 days</strong>. Once completed,
+      your account and personal data are permanently removed from our active systems and cannot be recovered.
+      Publicly approved, anonymized restaurant menu catalog entries may remain visible without any link to your identity.
     </p>
 
-    <h2>6. Children's Privacy</h2>
-    <p>Menu Hunter is not directed to children under the age of 13 (or the minimum legal age in your jurisdiction). We do not knowingly collect personal data from children.</p>
-
-    <h2>7. Your Rights</h2>
-    <p>Depending on your location (including the EEA, UK, Turkey/KVKK, or California), you may have the right to access, correct, export, or delete your personal data, or withdraw consent for location and personalized advertising via your device settings.</p>
-
-    <h2>8. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date.</p>
-
-    <h2>9. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:[YOUR_CONTACT_EMAIL]">[YOUR_CONTACT_EMAIL]</a>.</p>
+    <h2>Deleting Local App Data Immediately</h2>
+    <p>
+      You can sign out at any time from the <strong>Profile</strong> tab in the Menu Hunter app,
+      which immediately clears locally cached account data from your device.
+    </p>
 
     <footer>
-      &copy; 2026 Menu Hunter. All rights reserved.
+      &copy; 2026 Menu Hunter. For privacy inquiries, contact
+      <a href="mailto:[YOUR_CONTACT_EMAIL]">[YOUR_CONTACT_EMAIL]</a>.
     </footer>
   </main>
 </body>
